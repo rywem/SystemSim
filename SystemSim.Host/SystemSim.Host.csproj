@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>SystemSim.Host</RootNamespace>
+    <AssemblyName>SystemSim</AssemblyName>
+  </PropertyGroup>
+
+  <!--
+    To wire up a new module: add a ProjectReference to it below,
+    then register it inside Program.cs.
+  -->
+  <ItemGroup>
+    <ProjectReference Include="..\SystemSim.Core\SystemSim.Core.csproj" />
+    <ProjectReference Include="..\SystemSim.Modules.Client\SystemSim.Modules.Client.csproj" />
+    <ProjectReference Include="..\SystemSim.Modules.Server\SystemSim.Modules.Server.csproj" />
+  </ItemGroup>
+
+</Project>

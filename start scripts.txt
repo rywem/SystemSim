@@ -1,0 +1,10 @@
+E:\Development\Projects\SystemSim\SystemSim.Host\bin\Debug\net8.0\SystemSim.exe --module client
+E:\Development\Projects\SystemSim\SystemSim.Host\bin\Debug\net8.0\SystemSim.exe --module server
+E:\Development\Projects\SystemSim\SystemSim.Host\bin\Debug\net8.0\SystemSim.exe --module server --gap 800,2500 --scale 3.0
+
+E:\Development\Projects\SystemSim\SystemSim.Host\bin\Debug\net8.0\SystemSim.exe --module server --help
+
+
+
+dotnet run --project SystemSim.Server\SystemSim.Server.csproj
+dotnet run --project SystemSim.Client\SystemSim.Client.csproj
