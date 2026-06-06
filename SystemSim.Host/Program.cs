@@ -3,6 +3,17 @@ using SystemSim.Core;
 using SystemSim.Host;
 using SystemSim.Modules.Client;
 using SystemSim.Modules.Server;
+using SystemSim.Modules.Etl;
+using SystemSim.Modules.Db;
+using SystemSim.Modules.Compiler;
+using SystemSim.Modules.Monitor;
+using SystemSim.Modules.Spacecraft;
+using SystemSim.Modules.Engines;
+using SystemSim.Modules.Nav;
+using SystemSim.Modules.Sensors;
+using SystemSim.Modules.LifeSupport;
+using SystemSim.Modules.Power;
+using SystemSim.Modules.Damage;
 
 Console.OutputEncoding = System.Text.Encoding.UTF8;
 
@@ -15,6 +26,18 @@ SimulationSettings.SetScale(2.5);
 // add a Register(...) line below.
 ModuleRegistry.Register(new ClientModule());
 ModuleRegistry.Register(new ServerModule());
+ModuleRegistry.Register(new EtlModule());
+ModuleRegistry.Register(new DbModule());
+ModuleRegistry.Register(new CompilerModule());
+ModuleRegistry.Register(new MonitorModule());
+ModuleRegistry.Register(new SpacecraftModule());
+// Ship subsystems
+ModuleRegistry.Register(new EnginesModule());
+ModuleRegistry.Register(new NavModule());
+ModuleRegistry.Register(new SensorsModule());
+ModuleRegistry.Register(new LifeSupportModule());
+ModuleRegistry.Register(new PowerModule());
+ModuleRegistry.Register(new DamageModule());
 
 // ─── Parse args ────────────────────────────────────────────────────────────
 var cli = CliArgs.Parse(args);

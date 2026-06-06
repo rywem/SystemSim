@@ -52,8 +52,8 @@ public static class Palette
     };
 
     public static string RandomReadable() => Readable[RandomData.Rng.Next(Readable.Length)];
-    public static string RandomCool() => Cool[RandomData.Rng.Next(Cool.Length)];
-    public static string RandomWarm() => Warm[RandomData.Rng.Next(Warm.Length)];
+    public static string RandomCool()     => Cool[RandomData.Rng.Next(Cool.Length)];
+    public static string RandomWarm()     => Warm[RandomData.Rng.Next(Warm.Length)];
 
     /// <summary>
     /// Wraps text in a randomly chosen readable color using Spectre markup.

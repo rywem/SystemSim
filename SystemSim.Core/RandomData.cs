@@ -192,6 +192,6 @@ public static class RandomData
     /// </summary>
     public static string Fill(string template) =>
         template
-            .Replace("{n}", Rng.Next(1, 10_000).ToString())
+            .Replace("{n}",  Rng.Next(1, 10_000).ToString())
             .Replace("{id}", Hex(8));
 }

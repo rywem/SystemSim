@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>SystemSim.Modules.Power</RootNamespace>
+    <AssemblyName>SystemSim.Modules.Power</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SystemSim.Core\SystemSim.Core.csproj" />
+  </ItemGroup>
+
+</Project>

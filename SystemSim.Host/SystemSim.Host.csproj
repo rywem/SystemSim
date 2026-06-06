@@ -17,6 +17,18 @@
     <ProjectReference Include="..\SystemSim.Core\SystemSim.Core.csproj" />
     <ProjectReference Include="..\SystemSim.Modules.Client\SystemSim.Modules.Client.csproj" />
     <ProjectReference Include="..\SystemSim.Modules.Server\SystemSim.Modules.Server.csproj" />
+    <ProjectReference Include="..\SystemSim.Modules.Etl\SystemSim.Modules.Etl.csproj" />
+    <ProjectReference Include="..\SystemSim.Modules.Db\SystemSim.Modules.Db.csproj" />
+    <ProjectReference Include="..\SystemSim.Modules.Compiler\SystemSim.Modules.Compiler.csproj" />
+    <ProjectReference Include="..\SystemSim.Modules.Monitor\SystemSim.Modules.Monitor.csproj" />
+    <ProjectReference Include="..\SystemSim.Modules.Spacecraft\SystemSim.Modules.Spacecraft.csproj" />
+    <!-- Ship subsystems -->
+    <ProjectReference Include="..\SystemSim.Modules.Engines\SystemSim.Modules.Engines.csproj" />
+    <ProjectReference Include="..\SystemSim.Modules.Nav\SystemSim.Modules.Nav.csproj" />
+    <ProjectReference Include="..\SystemSim.Modules.Sensors\SystemSim.Modules.Sensors.csproj" />
+    <ProjectReference Include="..\SystemSim.Modules.LifeSupport\SystemSim.Modules.LifeSupport.csproj" />
+    <ProjectReference Include="..\SystemSim.Modules.Power\SystemSim.Modules.Power.csproj" />
+    <ProjectReference Include="..\SystemSim.Modules.Damage\SystemSim.Modules.Damage.csproj" />
   </ItemGroup>
 
 </Project>

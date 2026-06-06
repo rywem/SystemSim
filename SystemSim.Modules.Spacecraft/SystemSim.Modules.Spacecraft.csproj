@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>SystemSim.Modules.Spacecraft</RootNamespace>
+    <AssemblyName>SystemSim.Modules.Spacecraft</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SystemSim.Core\SystemSim.Core.csproj" />
+  </ItemGroup>
+
+</Project>

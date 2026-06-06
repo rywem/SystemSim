@@ -1,4 +1,4 @@
-﻿namespace SystemSim.Core;
+namespace SystemSim.Core;
 
 /// <summary>
 /// Mutable global settings for the simulation. Each app's Program.cs can
@@ -20,7 +20,7 @@ public static class SimulationSettings
     public static int MinGapMs { get; set; } = 400;
 
     /// <summary>Upper bound of the random gap between sequences/one-liners.</summary>
-    public static int MaxGapMs { get; set; } = 2_400;
+    public static int MaxGapMs { get; set; } = 1_400;
 
     /// <summary>Multiplier applied to per-entry delays inside a sequence.</summary>
     public static double DelayScale { get; set; } = 2.5;

@@ -1,10 +1,13 @@
-E:\Development\Projects\SystemSim\SystemSim.Host\bin\Debug\net8.0\SystemSim.exe --module client
-E:\Development\Projects\SystemSim\SystemSim.Host\bin\Debug\net8.0\SystemSim.exe --module server
-E:\Development\Projects\SystemSim\SystemSim.Host\bin\Debug\net8.0\SystemSim.exe --module server --gap 800,2500 --scale 3.0
-
-E:\Development\Projects\SystemSim\SystemSim.Host\bin\Debug\net8.0\SystemSim.exe --module server --help
-
-
-
-dotnet run --project SystemSim.Server\SystemSim.Server.csproj
-dotnet run --project SystemSim.Client\SystemSim.Client.csproj
+cd E:\Development\Projects\SystemSim && dotnet run --project SystemSim.Host -- --module client
+cd E:\Development\Projects\SystemSim && dotnet run --project SystemSim.Host -- --module server
+cd E:\Development\Projects\SystemSim && dotnet run --project SystemSim.Host -- --module etl
+cd E:\Development\Projects\SystemSim && dotnet run --project SystemSim.Host -- --module db
+cd E:\Development\Projects\SystemSim && dotnet run --project SystemSim.Host -- --module compiler
+cd E:\Development\Projects\SystemSim && dotnet run --project SystemSim.Host -- --module monitor
+cd E:\Development\Projects\SystemSim && dotnet run --project SystemSim.Host -- --module spacecraft
+cd E:\Development\Projects\SystemSim && dotnet run --project SystemSim.Host -- --module engines
+cd E:\Development\Projects\SystemSim && dotnet run --project SystemSim.Host -- --module nav
+cd E:\Development\Projects\SystemSim && dotnet run --project SystemSim.Host -- --module sensors
+cd E:\Development\Projects\SystemSim && dotnet run --project SystemSim.Host -- --module lifesupport
+cd E:\Development\Projects\SystemSim && dotnet run --project SystemSim.Host -- --module power
+cd E:\Development\Projects\SystemSim && dotnet run --project SystemSim.Host -- --module damage

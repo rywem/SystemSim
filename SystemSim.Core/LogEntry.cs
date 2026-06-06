@@ -1,4 +1,4 @@
-﻿namespace SystemSim.Core;
+namespace SystemSim.Core;
 
 /// <summary>
 /// A single log line produced by a sequence. Carries a small post-yield delay
