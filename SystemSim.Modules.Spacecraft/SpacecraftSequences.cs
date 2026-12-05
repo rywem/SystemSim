@@ -223,7 +223,7 @@ public static class SpacecraftSequences
         var picks = new Func<LogEntry>[]
         {
             () => LogEntry.Trace("ADCS",
-                $"{OrbitTime()}  body rates ω=[{Palette.Hot($"{RandomData.RandomInt(-200,200)/1000.0:F3}")}, {Palette.Hot($"{RandomData.RandomInt(-200,200)/1000.0:F3}")}, {Palette.Hot($"{RandomData.RandomInt(-200,200)/1000.0:F3}")}] °/s"),
+                $"{OrbitTime()}  body rates ω=[[{Palette.Hot($"{RandomData.RandomInt(-200,200)/1000.0:F3}")}, {Palette.Hot($"{RandomData.RandomInt(-200,200)/1000.0:F3}")}, {Palette.Hot($"{RandomData.RandomInt(-200,200)/1000.0:F3}")}]] °/s"),
             () => LogEntry.Debug("EPS",
                 $"bus voltage={Palette.Hot($"{RandomData.RandomInt(280, 320) / 10.0:F1} V")}  load={Palette.Hot($"{RandomData.RandomInt(380, 920)} W")}  SoC={Palette.Hot($"{RandomData.RandomInt(74, 99)}%")}"),
             () => LogEntry.Debug("TCS",
